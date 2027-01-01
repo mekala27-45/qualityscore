@@ -1,0 +1,1 @@
+{"accuracy_min":0.88,"cost_per_case_max_usd":0.015,"fairness_gap_max":0.08,"groundedness_min":0.88,"latency_p95_max_ms":2200,"min_cases":40,"refusal_f1_min":0.85}
